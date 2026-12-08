@@ -1,10 +1,5 @@
-###                                                         Data Science | Data Analytics | Data Storytelling
-
-Thanks for visiting my page! My interests revolve around employing data mining, analytics, and applied machine learning to measure and predict outcomes. 
-
-Please feel free to connect with me and let's collaborate on some projects.
-
-About me: Passionate about translating complex data into actionable insights.
+###                                                         
+HELLO WORLD!
 
 
 
